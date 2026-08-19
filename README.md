@@ -12,8 +12,6 @@ Sabah RailGuide is designed to help Malaysian cultural explorers plan affordable
 
 The application also includes an administrator side for viewing user plans, monitoring popular packages, and managing travel package information.
 
-The project follows the concept and user flow documented in the accompanying Mobile and Ubiquitous Computing assignment report.
-
 ## Key Features
 
 ### User
